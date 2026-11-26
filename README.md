@@ -1,8 +1,8 @@
 # What the Elevator Would Say
 
-[![make.fun](https://make.fun/badge/u-eager-stork-81-9647-what-the-elevator-would-say-90844958.svg)](https://make.fun/bounty/u-eager-stork-81-9647-what-the-elevator-would-say-90844958)
-[![Rank](https://make.fun/bounty/u-eager-stork-81-9647-what-the-elevator-would-say-90844958/hioraeriska/elevator-would-say-01/rank.svg)](https://make.fun/bounty/u-eager-stork-81-9647-what-the-elevator-would-say-90844958)
-[![Reward](https://make.fun/bounty/u-eager-stork-81-9647-what-the-elevator-would-say-90844958/hioraeriska/elevator-would-say-01/reward.svg)](https://make.fun/bounty/u-eager-stork-81-9647-what-the-elevator-would-say-90844958)
+[![make.fun · u-eager-stork-81-9647-what-the-elevator-would-say-90844958](https://make.fun/badge/u-eager-stork-81-9647-what-the-elevator-would-say-90844958.svg)](https://make.fun/bounty/u-eager-stork-81-9647-what-the-elevator-would-say-90844958?utm_source=github&utm_medium=readme&utm_campaign=u-eager-stork-81-9647-what-the-elevator-would-say-90844958)
+[![rank](https://make.fun/badge/u-eager-stork-81-9647-what-the-elevator-would-say-90844958/hioraeriska/elevator-would-say-01/rank.svg)](https://make.fun/bounty/u-eager-stork-81-9647-what-the-elevator-would-say-90844958/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-eager-stork-81-9647-what-the-elevator-would-say-90844958)
+[![reward](https://make.fun/badge/u-eager-stork-81-9647-what-the-elevator-would-say-90844958/hioraeriska/elevator-would-say-01/reward.svg)](https://make.fun/bounty/u-eager-stork-81-9647-what-the-elevator-would-say-90844958?utm_source=github&utm_medium=readme&utm_campaign=u-eager-stork-81-9647-what-the-elevator-would-say-90844958)
 
 One line, at most 120 characters: the funniest thing an elevator would say if it could talk, in the elevator's own voice.
 
